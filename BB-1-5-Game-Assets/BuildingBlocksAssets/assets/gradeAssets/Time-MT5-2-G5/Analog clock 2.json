@@ -1,0 +1,27 @@
+{"frames": [
+
+{
+	"filename": "Symbol 28 instance 10000",
+	"frame": {"x":0,"y":0,"w":281,"h":287},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":281,"h":287},
+	"sourceSize": {"w":281,"h":287}
+}
+,{
+	"filename": "Symbol 28 instance 10001",
+	"frame": {"x":281,"y":0,"w":282,"h":287},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":287},
+	"sourceSize": {"w":282,"h":287}
+}],
+"meta": {
+	"app": "Adobe Animate",
+	"version": "24.0.13.5",
+	"image": "Analog clock 2.png",
+	"format": "RGBA8888",
+	"size": {"w":563,"h":287},
+	"scale": "1"
+}
+}
